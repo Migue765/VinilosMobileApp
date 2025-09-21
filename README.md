@@ -77,9 +77,3 @@ El proyecto incluye pruebas instrumentadas para verificar la funcionalidad:
 ## 📄 Licencia
 
 Este proyecto fue desarrollado como parte de un proyecto académico.
-
-## 👨‍💻 Autor
-
-**Miguel Alejandro Gómez Alarcón**
-- GitHub: [@Migue765](https://github.com/Migue765)
-- LinkedIn: [miguel-gomez-alarcon](https://www.linkedin.com/in/miguel-gomez-alarcon/)
